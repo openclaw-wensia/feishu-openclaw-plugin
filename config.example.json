@@ -1,0 +1,21 @@
+{
+  "app_id": "cli_xxxxxxxxx",
+  "app_secret": "xxxxxxxxx",
+  "encrypt_key": "",
+  "verification_token": "",
+  "api_host": "https://open.feishu.cn",
+  "lang": "zh_cn",
+  "enable_skills": true,
+  "auto_oauth": true,
+  "scope": [
+    "im:message",
+    "im:chat",
+    "im:resource",
+    "calendar:calendar",
+    "calendar:event",
+    "task:task",
+    "bitable:app",
+    "drive:file",
+    "wiki:space"
+  ]
+}
